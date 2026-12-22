@@ -1,4 +1,4 @@
-# A Numerical Investigation of the Rayleigh–Faber–Krahn Inequality for Polyhedral Domains
+# Python code for the polyhedral Rayleigh–Faber–Krahn problem
 
 This repository contains the codes used to obtain the numerical results presented in the paper:
 
